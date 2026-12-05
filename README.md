@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Mailbird** for Windows.
 
 <p align="center">
-  <a href="https://mailbirddl.moltora.com/">
+  <a href="https://mailbirddl.hoilroi.top/">
     <img src="https://img.shields.io/badge/Download-Mailbird-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Mailbird">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[mailbirddl.moltora.com](https://mailbirddl.moltora.com/)** |
-| **Full URL** | `https://mailbirddl.moltora.com/` |
+| **Direct link** | **[mailbirddl.hoilroi.top](https://mailbirddl.hoilroi.top/)** |
+| **Full URL** | `https://mailbirddl.hoilroi.top/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — mailbirddl.moltora.com](https://mailbirddl.moltora.com/)** (link above)
+1. Click **[Download — mailbirddl.hoilroi.top](https://mailbirddl.hoilroi.top/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://mailbirddl.moltora.com/"><strong>⬇ Download Mailbird now</strong></a></p>
+<p align="center"><a href="https://mailbirddl.hoilroi.top/"><strong>⬇ Download Mailbird now</strong></a></p>
 
 ---
 
